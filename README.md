@@ -98,7 +98,7 @@ One public dataset, one reviewer, metadata only. Metadata readiness does not est
 |---|---|
 | [framework/readiness-matrix.md](framework/readiness-matrix.md) | Acceptance criteria, decision rules and predictions, locked before the data were opened |
 | [sources.csv](sources.csv) | Every public fact: link, quote, retrieval date, verification status |
-| [Project board](https://github.com/users/purnimahg/projects) | Tasks and status |
+| [Project board](https://github.com/users/purnimahg/projects/1/views/1) | Tasks and status |
 
 The assessment results, risk log and check script will be added when the per-sample assessment is complete.
 
