@@ -85,4 +85,4 @@ Any change to sections 1–4 after this commit is a change request: new version 
 | CR | Date | Version | Change | Sections 1–5 affected? | Made before or after seeing sample-level data |
 |---|---|---|---|---|---|
 | — | 2026-12-03 | v0.1 | Locked at G0 (commit 337e7a3) | — | Before |
-| CR-001 | 2026-12-03 | v0.2 | Basis line generalised from a named public collaboration to a hypothetical platform, so the project is not tied to one company. Requirements, R/C grid, triggers, disposition rules and predictions unchanged. | No | ___ |
+| CR-001 | 2026-12-03 | v0.2 | Basis line generalised from a named public collaboration to a hypothetical platform, so the project is not tied to one company. Requirements, R/C grid, triggers, disposition rules and predictions unchanged. | No | Before |
