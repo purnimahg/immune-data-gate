@@ -1,9 +1,9 @@
-# ImmuneData Gate — G0 Readiness Matrix
+# ImmuneData Gate — G0 Readiness Matrix (v0.2)
 
 **Status:** Locked at G0, committed **before** the GSE120575 sample-level metadata (Table S1 / GEO annotations) was opened.
 **Purpose:** Define, in advance, what evidence each intended use requires, so the G2 assessment is a test, not a description written after seeing the data.
 **Principle:** Readiness is determined by the intended use of the evidence, not by how much data is available.
-**Basis:** The four intended uses are the AMICA-OS applications named publicly for the Immunai–AstraZeneca collaboration (sources.csv S03). The requirements below are **design choices (ASSUMPTION)** informed by regulated bioanalysis practice (fitness for intended use) and public FDA guidance. They are not regulatory requirements and would need scientific agreement in a real program.
+**Basis:** The four intended uses are development decisions that a hypothetical AI immune-profiling platform (a harmonised single-cell immune atlas plus a foundation model, used by drug developers) could be asked to support. The platform is a thought model built from public descriptions of how AI immune profiling is used in drug development; it does not describe any company's systems. The requirements below are **design choices (ASSUMPTION)** informed by regulated bioanalysis practice (fitness for intended use) and public FDA guidance. They are not regulatory requirements and would need scientific agreement in a real program.
 
 ## 1. Evidence requirements
 
@@ -78,3 +78,11 @@ These predictions cover exploratory use only. The mechanism-of-action prediction
 ## 6. Change control
 
 Any change to sections 1–4 after this commit is a change request: new version number, reason, date, and whether it was made before or after seeing the data.
+
+
+### Change log
+
+| CR | Date | Version | Change | Sections 1–5 affected? | Made before or after seeing sample-level data |
+|---|---|---|---|---|---|
+| — | 2026-12-03 | v0.1 | Locked at G0 (commit 337e7a3) | — | Before |
+| CR-001 | 2026-12-03 | v0.2 | Basis line generalised from a named public collaboration to a hypothetical platform, so the project is not tied to one company. Requirements, R/C grid, triggers, disposition rules and predictions unchanged. | No | ___ |
